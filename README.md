@@ -63,3 +63,7 @@ The analysis uses municipal-level aggregated occurrence records. Recorded occurr
 
 Mining Engineering Master's Student  
 Federal University of Ouro Preto (UFOP), Brazil
+
+## Project Map
+
+![Gold Occurrence Distribution in Minas Gerais](maps/Gold_Occurrence_Distribution_Minas_Gerais.png)
