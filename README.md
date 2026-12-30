@@ -66,4 +66,4 @@ Federal University of Ouro Preto (UFOP), Brazil
 
 ## Project Map
 
-![Gold Occurrence Distribution in Minas Gerais](maps/Gold_Occurrence_Distribution_Minas_Gerais.png)
+![Gold Occurrence Distribution in Minas Gerais](maps/Gold_Occurrence_Distribution_Minas_Gerais.img.png)
