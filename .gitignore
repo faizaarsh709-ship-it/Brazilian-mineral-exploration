@@ -1,0 +1,10 @@
+
+.venv/
+__pycache__/
+.idea/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db
+
+minas_gerais_geological_data.geojson
